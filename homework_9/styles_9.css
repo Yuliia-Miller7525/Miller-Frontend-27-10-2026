@@ -1,0 +1,18 @@
+.voting {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+}
+.voting__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.voting__emoji {
+  font-size: 30px;
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+  padding: 0;
+}
